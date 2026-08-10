@@ -1,0 +1,142 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  outline: none;
+  border: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  padding: 0 10%;
+  background: linear-gradient(to right, rgb(255,255,255), rgb(254, 215, 173));
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.header-logo {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(88, 69, 31, 0.9);
+}
+.header-logo span {
+  font-size: 62px;
+  color: rgb(65, 54, 5);
+  line-height: 0.2;
+}
+
+nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 50px 0;
+}
+.nav-item {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: rgb(78, 65, 6);
+  transition: 0.3s;
+  cursor: pointer;
+  text-transform: capitalize;
+  display: inline-block;
+  padding: 8px 16px;          
+  border: 2px solid rgb(78, 65, 6);    
+  border-radius: 20px;         
+  text-decoration: none;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  height: 90vh;
+}
+
+.content h3 {
+  font-size: 3rem;
+  color: rgba(43, 58, 85, 0.9);
+}
+
+.content h1 {
+  font-size: 5.5rem;
+  color: rgba(43, 58, 85, 0.9);
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 5px;
+  margin: -40px 0;
+}
+h1 span {
+  color: rgb(126, 107, 26);
+}
+
+.content p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: rgb(17, 13, 13);
+  margin-top: 20px;
+}
+
+.content p span {
+  color: rgb(26, 91, 231);
+  font-weight: bold;
+}
+
+.cta-section button {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  height: 50px;
+  width: 300px;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(11, 11, 17, 0.2);
+}
+
+.cta-1 {
+  background-color: rgba(43, 58, 85, 0.9);
+  color: white;
+}
+.cta-2 {
+  background-color: transparent;
+  color: rgb(116, 91, 9);
+  border: 2px solid rgb(116, 91, 9);
+}
+
+.social-section {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-top: 30px;
+}
+.social-section i {
+  font-size: 18px;
+  font-weight: 600;
+  border: 2px solid rgba(78, 65, 6, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  width: 20px;
+  padding: 8px;
+  border-radius: 25px;
+  color: rgba(78, 65, 6, 0.9);
+  cursor: pointer;
+}
+
+img {
+  border-radius: 20%;
+}
